@@ -89,42 +89,6 @@ canvas {
   aspect-ratio: 1;
 }
 
-/* Overlay for start/game over screens */
-.overlay {
-  position: absolute;
-  top: 22px;
-  left: 6px;
-  right: 6px;
-  bottom: 6px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background: rgba(123, 143, 78, 0.92);
-  z-index: 2;
-  border-radius: 2px;
-}
-
-.overlay.hidden {
-  display: none;
-}
-
-.overlay-title {
-  color: #2b3a1a;
-  font-size: 22px;
-  font-weight: bold;
-  font-family: 'Courier New', monospace;
-  margin-bottom: 16px;
-  letter-spacing: 2px;
-}
-
-.overlay-msg {
-  color: #3a4f28;
-  font-size: 11px;
-  font-family: 'Courier New', monospace;
-  text-align: center;
-  line-height: 1.6;
-}
 
 /* D-pad controls */
 .controls {
